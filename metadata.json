@@ -1,0 +1,6 @@
+{
+  "name": "CareBridge Smart Healthcare",
+  "description": "AI and Machine Learning powered Smart Healthcare Management System for symptom checking, disease estimation, specialist recommendations, appointments, medicine reminders, and clinical administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
